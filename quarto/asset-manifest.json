@@ -50,5 +50,25 @@
   "assets/image/error.svg": {
     "source": "/Users/wistaria/Library/CloudStorage/Dropbox/development/computer-experiments/lecture/image/error.pdf",
     "sha256": "cd874e29c87d5a6076d2ea6a74457549d14537ff4d233a6b49e987f1711191bc"
+  },
+  "assets/image/steepest-descent.svg": {
+    "source": "/Users/wistaria/Library/CloudStorage/Dropbox/development/computer-experiments/lecture/image/steepest-descent.pdf",
+    "sha256": "e0bad9be8027a0f7267e89ff0b7243992d993bef95e935b86a0e5bf77296ce82"
+  },
+  "assets/image/diff.svg": {
+    "source": "/Users/wistaria/Library/CloudStorage/Dropbox/development/computer-experiments/lecture/image/diff.pdf",
+    "sha256": "509407a9373b1608300b42d1bce03edf72c0732ba54485f1f6a8e456b70bffa7"
+  },
+  "assets/image/compgraph.svg": {
+    "source": "/Users/wistaria/Library/CloudStorage/Dropbox/development/computer-experiments/lecture/image/compgraph.pdf",
+    "sha256": "355e5191d24ac24f65d301a5b4e67e72c28429d5be3a0012fa198c98091247c5"
+  },
+  "assets/image/neldermead.svg": {
+    "source": "/Users/wistaria/Library/CloudStorage/Dropbox/development/computer-experiments/lecture/image/neldermead.pdf",
+    "sha256": "88c5746a98875886963b33c9c0ad351ebbf4abc451e79359bd0e6bb65c424bed"
+  },
+  "assets/image/potential.svg": {
+    "source": "/Users/wistaria/Library/CloudStorage/Dropbox/development/computer-experiments/lecture/image/potential.pdf",
+    "sha256": "cbcb173e7c263e1a55995272cc87e7ee49e896ecae1fb9dbf64086780cab9915"
   }
 }

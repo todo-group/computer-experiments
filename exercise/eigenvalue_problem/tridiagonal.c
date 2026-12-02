@@ -21,12 +21,12 @@ void set_matrix(int dim, double* diag, double* lower, double* upper)
     for (int i = 0; i < dim; ++i)
     {
         const double x = h * (i + 1);
-        diag[i] = 2 * hsinv + V(x);
+        diag[i] = hsinv + V(x);
     }
     for (int i = 0; i < (dim - 1); ++i)
     {
-        lower[i] = -hsinv;
-        upper[i] = -hsinv;
+        lower[i] = -0.5 * hsinv;
+        upper[i] = -0.5 * hsinv;
     }
 }
 

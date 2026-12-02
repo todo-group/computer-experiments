@@ -1,3 +1,4 @@
+cmake_minimum_required(VERSION 3.15)
 file(GLOB SRC ${CMAKE_CURRENT_SOURCE_DIR}/*.c)
 foreach(FNAME IN LISTS SRC)
     get_filename_component(TAG ${FNAME} NAME_WE)
